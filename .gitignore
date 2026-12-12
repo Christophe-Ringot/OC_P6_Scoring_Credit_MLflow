@@ -1,0 +1,14 @@
+# Données Kaggle : trop volumineuses, à télécharger séparément
+data/
+
+# Fichiers générés par le notebook
+mlruns/
+preprocessing_artifacts/
+feature_importance.csv
+run_metadata.json
+submission.csv
+
+# Python et Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/

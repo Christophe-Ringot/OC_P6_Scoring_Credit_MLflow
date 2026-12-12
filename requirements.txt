@@ -1,0 +1,11 @@
+# Liste reconstituée à partir des imports du notebook.
+# Seule la version de MLflow est connue (visible sur les captures).
+mlflow==3.7.0
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+matplotlib
+seaborn
+ipykernel
