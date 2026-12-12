@@ -209,8 +209,8 @@ total : prévoir une machine avec beaucoup de mémoire.
 ### 1. Cloner le dépôt
 
 ```bash
-git clone https://github.com/Christophe-Ringot/OC_P6_pret_a_depenser.git
-cd OC_P6_pret_a_depenser
+git clone https://github.com/Christophe-Ringot/OC_P6_Scoring_Credit_MLflow.git
+cd OC_P6_Scoring_Credit_MLflow
 ```
 
 ### 2. Installer les dépendances
